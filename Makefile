@@ -1,7 +1,7 @@
 IMAGES := $(shell docker images -f "dangling=true" -q)
 CONTAINERS := $(shell docker ps -a -q -f status=exited)
 VOLUME := md-sharp-data
-VERSION := 0.1
+VERSION := 0.2
 REPOSITORY := localhost
 IMAGE := md-sharp
 

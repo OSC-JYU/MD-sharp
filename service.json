@@ -65,12 +65,21 @@
         },
 
         "flip": {
-            "name": "Flip",
+            "name": "Flip vertically",
             "output": "image",
-            "description": "Flip image vertically.",
+            "description": "Mirror the image top to bottom.",
             "params": {},
             "params_help": {},
-            "info": "I flipped image."
+            "info": "I flipped the image vertically."
+        },
+
+        "flip_horizontal": {
+            "name": "Flip horizontally",
+            "output": "image",
+            "description": "Mirror the image left to right.",
+            "params": {},
+            "params_help": {},
+            "info": "I flipped the image horizontally."
         },
 
         "rotate": {
